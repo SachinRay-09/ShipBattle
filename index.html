@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ship Battle</title>
+    <link rel="icon" type="image/png" href="assets/logo/logo1.png" />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <!-- Nav bar -->
+    <div class="top-bar">
+      <img src="assets/logo/logo1.png" class="app-logo" />
+      <h1 class="app-name">Ship Battle</h1>
+    </div>
+
+    <!-- Main body -->
+    <h2
+      style="
+        display: flex;
+        justify-self: center;
+        margin-top: 50px;
+        margin-bottom: 50px;
+      "
+    >
+      Place your ships on your grid
+    </h2>
+    <div class="grids-container" id="grids-container">
+      <div>
+        <div class="j-index" id="j-index"></div>
+        <div class="i-index" id="i-index"></div>
+        <div class="player-grid" id="player-grid"></div>
+      </div>
+      <div class="stat-block">
+        <div>
+          <h3>Player Stat</h3>
+          <h3 id="player_score">(0)</h3>
+        </div>
+        <div>
+          <h3>Bot Stat</h3>
+          <h3 id="bot_score">(0)</h3>
+        </div>
+      </div>
+      <div>
+        <div class="j-bot-index" id="j-bot-index"></div>
+        <div class="i-bot-index" id="i-bot-index"></div>
+        <div class="bot-grid" id="bot-grid"></div>
+      </div>
+    </div>
+    <div class="ship-wreck" id="ship-wreck"></div>
+    <div class="ready-check" id="ready-check"></div>
+    <h2 class="turn-shower" id="turn-shower"></h2>
+  </body>
+  <script src="index.js"></script>
+  <script type="module" src="bot_logic.js"></script>
+  <script type="module" src="player_logic.js"></script>
+  <script type="module" src="battle.js"></script>
+</html>

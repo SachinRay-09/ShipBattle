@@ -1,0 +1,31 @@
+1. Make a grid - Most probably take 10x10 or 20x20.
+   a. We will use a 2D array to represent the grid.
+2. After the UI looks complete, start with the logic.
+3. First choose how many ships you want to have in the game. Users will choose this. (default 8)
+4. Start with making a class with "ship" as object which will have the following attributes:
+   a. Ship Number (1, 2, 3, 4, 5)
+   b. Size of the ship in blocks (1, 2, 3, 4, 5)- ship with size 2 will take 2 boxes in the grid.
+5. Create a function to randomly place the ships on the grid. This function should ensure that ships do not overlap and are placed within the bounds of the grid.
+   a. We can do this by Trial and Error method. We can randomly generate a index (row,column) and a direction (horizontal or vertical) for each ship, and check if the placement is valid (i.e., it does not overlap with existing ships and is within the grid boundaries). If the placement is invalid, we can repeat the process until we find a valid placement for each ship. This will need two functions/methods:
+      i. One function to generate random index and direction.
+      ii. Another function to check if the placement is valid.
+      iii. If the placement is valid, we can update the grid to mark the positions of the ship.
+      iv. If some ship remains unplaced after a certain number of attempts, we can reset the grid and start the placement process again to ensure that all ships are placed correctly.
+   b. We can do this efficiently by pre-computing the valid placements for each ship size and then randomly selecting from those valid placements. This way, we can avoid the trial and error method and ensure that all ships are placed correctly without overlaps.
+6. Once the ships are placed for bot/PC player, we can start the game loop where the user can input their guesses (row and column) to try to hit the ships.
+    a. We can create a function to handle the user's input and check if it is a hit or a miss.
+    b. If the user hits a ship, we can update the grid to mark the hit and check if the ship is completely sunk (i.e., all blocks of the ship are hit).
+    c. If the user misses, we can update the grid to mark the miss.
+    d. We can also keep track of the number of hits and misses for each player and display it to the user.
+7. We will have to make a similar logic for the bot/PC player to make its guesses. The bot can use a simple random guessing strategy or a more advanced strategy based on the user's previous hits and misses.
+8. The game continues until one player sinks all the opponent's ships. We can create a function to check for the end of the game and declare the winner.
+9. Finally, we can add some additional features such as a scoreboard, different difficulty levels for the bot, and the ability to play multiple rounds. We can also add some sound effects and animations to make the game more enjoyable for the user.
+
+
+
+The project look big and complex, and it's true- it does have many components, but if we break it down into smaller steps and implement each step one at a time, it becomes manageable. We can start with the basic grid and ship placement logic, and then gradually add the game loop and user interaction. With careful planning and implementation, we can create a fun and engaging Battleship game!
+
+I want to design the UI first so that I can visualize the game and then implement the logic based on the UI design. The UI will consist of a grid for the player's ships and a grid for the opponent's ships, along with buttons for starting the game, making guesses, and displaying the results. Once the UI is complete, I can start implementing the logic for ship placement, user input handling, and game progression.
+I will have to make a waiting period/logic so that game doesn't start until the pre-computing or ship placement is done for the bot/PC player. This can be achieved by using a loading screen or a progress bar to indicate that the game is preparing the ships for the bot/PC player. Once the ship placement is complete, we can transition to the main game screen where the user can start making guesses. This will ensure that the user has a smooth experience and does not encounter any issues with the game starting before the bot/PC player's ships are ready.
+
+We will just use HTML/CSS and JavaScript. It will be a simple hobby/practice project to learn step-wise thinking and implementation as well have getting more familiar with JavaScript and DOM manipulation. This will also help me understand how to optimize based on the logic and structure of the code, and how to break down a complex problem into smaller, manageable parts.
